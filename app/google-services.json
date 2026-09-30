@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286777665046",
+    "project_id": "innova-bharat",
+    "storage_bucket": "innova-bharat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286777665046:android:16f6aa5a2af0d7ec38f737",
+        "android_client_info": {
+          "package_name": "com.android.innovabharat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCO5ABrXXFKIuYmbDWmr_BOSHQaH3MVVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
