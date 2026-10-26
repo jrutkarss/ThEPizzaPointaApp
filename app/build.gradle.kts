@@ -5,26 +5,29 @@ plugins {
 }
 
 android {
-    namespace = "com.android.innovabharat"
+    namespace = "com.innovabharat.pizzapoint"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.android.innovabharat"
+        applicationId = "com.innovabharat.pizzapoint"
         minSdk = 28
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 6
+        versionName = "v1.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildTypes {
         release {
-            optimization {
-                enable = false
-            }
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
         }
     }
     compileOptions {

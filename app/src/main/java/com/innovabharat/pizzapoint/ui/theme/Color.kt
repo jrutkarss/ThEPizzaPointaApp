@@ -1,4 +1,4 @@
-package com.android.innovabharat.ui.theme
+package com.innovabharat.pizzapoint.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

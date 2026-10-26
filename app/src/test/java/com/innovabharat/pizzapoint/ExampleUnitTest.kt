@@ -1,4 +1,4 @@
-package com.android.innovabharat
+package com.innovabharat.pizzapoint
 
 import org.junit.Test
 
